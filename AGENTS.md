@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site photos live in public/images (not CDN assets): the client hosts the static build on their own domain via FTP, so every file must ship inside dist/client.
+- "/" is prerendered (vite.config.ts) so dist/client/index.html works on plain static hosting; keep the site free of server functions and backend calls.
