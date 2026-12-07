@@ -118,6 +118,7 @@ function Index() {
   const [open, setOpen] = useState(false);
   return (
     <div className="font-sans text-foreground">
+      <a href="#inicio" className="absolute left-4 top-4 z-[100] -translate-y-20 rounded-md bg-secondary px-4 py-2 font-semibold text-secondary-foreground shadow-lg transition-transform focus:translate-y-0 focus:outline-2 focus:outline-offset-2 focus:outline-secondary">Pular para o conteúdo</a>
       <script type="application/ld+json">{JSON.stringify(businessStructuredData)}</script>
       <div className="hidden bg-navy-deep text-sm text-primary-foreground/80 md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-2">
@@ -140,12 +141,12 @@ function Index() {
               <a key={id} href={`#${id}`} className="font-display text-lg font-semibold uppercase tracking-wide text-primary transition-colors hover:text-secondary-foreground hover:underline hover:decoration-secondary hover:decoration-4 hover:underline-offset-8">{l}</a>
             ))}
           </nav>
-          <button className="lg:hidden" aria-label="Abrir menu" onClick={() => setOpen(!open)}>
+          <button className="lg:hidden" aria-label={open ? "Fechar menu" : "Abrir menu"} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>
             {open ? <X className="size-7 text-primary" /> : <Menu className="size-7 text-primary" />}
           </button>
         </div>
         {open && (
-          <nav className="border-t border-border bg-card px-6 py-3 lg:hidden">
+          <nav id="mobile-navigation" aria-label="Navegação móvel" className="border-t border-border bg-card px-6 py-3 lg:hidden">
             {nav.map(([l, id]) => (
               <a key={id} href={`#${id}`} onClick={() => setOpen(false)} className="block py-2 font-display text-lg font-semibold uppercase text-primary">{l}</a>
             ))}
@@ -153,7 +154,7 @@ function Index() {
         )}
       </header>
 
-      <section id="inicio" className="relative isolate overflow-hidden bg-navy-deep">
+      <section id="inicio" tabIndex={-1} className="relative isolate overflow-hidden bg-navy-deep">
         <img src="/images/bonanterraplenagem-caxiasdosul.jpg" alt="Máquinas da Bonan Terraplenagem em obra" width={1280} height={720} className="absolute inset-0 -z-10 size-full object-cover opacity-45" />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy-deep/80 to-transparent" />
         <div className="mx-auto max-w-7xl px-6 py-28 md:py-40">
