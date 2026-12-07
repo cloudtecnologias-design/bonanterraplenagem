@@ -178,7 +178,7 @@ function Index() {
         <SectionTitle kicker="Nossas obras">Galeria</SectionTitle>
         <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
           {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
-            <a key={n} href={`/images/galeria-${n}.jpg`} target="_blank" rel="noreferrer" className="group overflow-hidden rounded-lg">
+            <a key={n} href={`/images/galeria-${n}.jpg`} target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-lg">
               <img src={`/images/galeria-${n}.jpg`} alt={`Obra Bonan Terraplenagem ${n}`} loading="lazy" className="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-110" />
             </a>
           ))}
