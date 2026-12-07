@@ -5,19 +5,26 @@ import { Facebook, Instagram, Mail, MapPin, Menu, Phone, X, MessageCircle } from
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bonan Terraplenagem – Caxias do Sul/RS" },
+      { title: "Bonan Terraplenagem | Terraplenagem em Caxias do Sul – RS" },
       {
         name: "description",
         content:
-          "Empresa familiar com mais de 40 anos de experiência em terraplenagem: escavação, aterro, drenagem, demolições, estradas e açudes em Caxias do Sul/RS.",
+          "Bonan Terraplenagem em Caxias do Sul/RS. Mais de 40 anos de experiência em escavação, aterro, drenagem, nivelamento, compactação, demolições, estradas e açudes. Solicite um orçamento.",
       },
-      { property: "og:title", content: "Bonan Terraplenagem – Caxias do Sul/RS" },
-      { property: "og:description", content: "Empresa familiar com mais de 40 anos de experiência em terraplenagem em Caxias do Sul/RS." },
+      { property: "og:title", content: "Bonan Terraplenagem | Terraplenagem em Caxias do Sul – RS" },
+      { property: "og:description", content: "Mais de 40 anos de experiência em escavação, aterro, drenagem, nivelamento, compactação e demolições em Caxias do Sul/RS." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://bonanterraplenagem.com.br/" },
+      { property: "og:site_name", content: "Bonan Terraplenagem" },
+      { property: "og:locale", content: "pt_BR" },
+      { property: "og:image", content: "https://bonanterraplenagem.com.br/images/bonanterraplenagem-caxiasdosul.jpg" },
+      { property: "og:image:alt", content: "Máquinas da Bonan Terraplenagem em obra em Caxias do Sul" },
+      { name: "twitter:title", content: "Bonan Terraplenagem | Caxias do Sul – RS" },
+      { name: "twitter:description", content: "Mais de 40 anos de experiência em terraplenagem em Caxias do Sul/RS." },
+      { name: "twitter:image", content: "https://bonanterraplenagem.com.br/images/bonanterraplenagem-caxiasdosul.jpg" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://bonanterraplenagem.com.br/" }],
   }),
   component: Index,
 });
