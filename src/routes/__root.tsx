@@ -84,10 +84,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Bonan Terraplenagem – Caxias do Sul/RS" },
       { name: "description", content: "Bonan Terraplenagem: mais de 40 anos de experiência em escavação, aterro, drenagem, demolições e terraplenagem em Caxias do Sul/RS." },
       { name: "author", content: "Bonan Terraplenagem" },
+      { name: "robots", content: "index, follow, max-image-preview:large" },
+      { property: "og:site_name", content: "Bonan Terraplenagem" },
+      { property: "og:locale", content: "pt_BR" },
       { property: "og:title", content: "Bonan Terraplenagem" },
       { property: "og:description", content: "Bonan Terraplenagem: mais de 40 anos de experiência em escavação, aterro, drenagem, demolições e terraplenagem em Caxias do Sul/RS." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Bonan Terraplenagem – Caxias do Sul/RS" },
+      { name: "twitter:description", content: "Mais de 40 anos de experiência em terraplenagem, escavação, aterro, drenagem e demolições em Caxias do Sul/RS." },
           ],
     links: [
       {
