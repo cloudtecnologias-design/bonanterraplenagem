@@ -159,7 +159,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-6 py-28 md:py-40">
           <p className="font-display text-lg font-bold uppercase tracking-[0.3em] text-secondary">Caxias do Sul · RS</p>
           <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold uppercase leading-[0.95] text-primary-foreground md:text-7xl">Bonan Terraplenagem</h1>
-          <p className="mt-6 max-w-xl text-lg text-primary-foreground/85">Com mais de 30 anos de experiência, iniciou as atividades na construção e, ao longo do tempo, percebeu-se a necessidade dos clientes pelos serviços de terraplenagens.</p>
+          <p className="mt-6 max-w-xl text-lg text-primary-foreground/85">Com mais de 40 anos de experiência, iniciou as atividades na construção e, ao longo do tempo, percebeu-se a necessidade dos clientes pelos serviços de terraplenagens.</p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a href="#contato" className="rounded-md bg-secondary px-7 py-3 font-display text-lg font-bold uppercase tracking-wide text-secondary-foreground transition hover:brightness-110">Solicite um orçamento</a>
             <a href="#servicos" className="rounded-md border-2 border-primary-foreground/40 px-7 py-3 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground transition hover:border-secondary hover:text-secondary">Nossos serviços</a>
