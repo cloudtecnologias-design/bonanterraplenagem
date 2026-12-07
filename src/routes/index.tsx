@@ -12,6 +12,9 @@ export const Route = createFileRoute("/")({
           "Empresa familiar com mais de 40 anos de experiência em terraplenagem: escavação, aterro, drenagem, demolições, estradas e açudes em Caxias do Sul/RS.",
       },
       { property: "og:title", content: "Bonan Terraplenagem – Caxias do Sul/RS" },
+      { property: "og:description", content: "Empresa familiar com mais de 40 anos de experiência em terraplenagem em Caxias do Sul/RS." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -82,7 +85,7 @@ function Index() {
 
       <header className="sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
-          <a href="#inicio"><img src="/images/bonan.jpg" alt="Bonan Construções e Terraplenagens" width={256} height={147} className="h-14 w-auto" /></a>
+          <a href="#inicio"><img src="/images/bonan-logo.jpg" alt="Bonan Construções e Terraplenagens" width={256} height={147} className="h-14 w-auto" /></a>
           <nav className="hidden gap-7 lg:flex">
             {nav.map(([l, id]) => (
               <a key={id} href={`#${id}`} className="font-display text-lg font-semibold uppercase tracking-wide text-primary transition-colors hover:text-secondary-foreground hover:underline hover:decoration-secondary hover:decoration-4 hover:underline-offset-8">{l}</a>
