@@ -206,7 +206,7 @@ function Index() {
 
       <footer className="bg-navy-deep py-10 text-primary-foreground/70">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 text-sm md:flex-row">
-          <p>Bonan Terraplenagem © {new Date().getFullYear()} Todos os direitos reservados.</p>
+          <p>Bonan Terraplenagem</p>
           <p><a href="https://www.vipart.com.br" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-secondary">Vip Art © 2026 Todos os direitos reservados.</a></p>
           <nav className="flex flex-wrap justify-center gap-5">
             {nav.slice(1).map(([l, id]) => <a key={id} href={`#${id}`} className="uppercase hover:text-secondary">{l}</a>)}
