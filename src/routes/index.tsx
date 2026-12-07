@@ -73,10 +73,52 @@ const IG = "https://www.instagram.com/bonanterraplenagem/";
 const EMAIL = "bonan@bonanterraplenagem.com.br";
 const ENDERECO = "Rua Renato Masiero, 67 - Jardim das Hortências, Caxias do Sul - RS, 95058-320";
 
+const businessStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  name: "Bonan Terraplenagem",
+  url: "https://bonanterraplenagem.com.br/",
+  image: "https://bonanterraplenagem.com.br/images/bonanterraplenagem-caxiasdosul.jpg",
+  logo: "https://bonanterraplenagem.com.br/images/bonan-logo.jpg",
+  description:
+    "Empresa familiar de terraplenagem em Caxias do Sul/RS, com mais de 40 anos de experiência em escavação, aterro, drenagem, nivelamento, compactação, demolições mecanizadas e preparação de terrenos.",
+  email: "bonan@bonanterraplenagem.com.br",
+  telephone: "+55 54 3229-2327",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Rua Renato Masiero, 67, Jardim das Hortências",
+    addressLocality: "Caxias do Sul",
+    addressRegion: "RS",
+    postalCode: "95058-320",
+    addressCountry: "BR",
+  },
+  areaServed: {
+    "@type": "City",
+    name: "Caxias do Sul",
+  },
+  sameAs: [
+    "https://www.facebook.com/Bonan-Terraplenagem-425885127505596/",
+    "https://www.instagram.com/bonanterraplenagem/",
+  ],
+  knowsAbout: [
+    "Terraplenagem",
+    "Escavação",
+    "Aterro",
+    "Drenagem",
+    "Nivelamento de terrenos",
+    "Compactação de solo",
+    "Demolições mecanizadas",
+    "Abertura de estradas e acessos",
+    "Açudes e lagos",
+    "Preparação de sub-leito, leito e base para pisos",
+  ],
+};
+
 function Index() {
   const [open, setOpen] = useState(false);
   return (
     <div className="font-sans text-foreground">
+      <script type="application/ld+json">{JSON.stringify(businessStructuredData)}</script>
       <div className="hidden bg-navy-deep text-sm text-primary-foreground/80 md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-2">
           <span className="flex items-center gap-2"><MapPin className="size-4 shrink-0 text-secondary" />Rua Renato Masiero, 67 - B: Jardim das Hortências · Caxias do Sul/RS</span>
