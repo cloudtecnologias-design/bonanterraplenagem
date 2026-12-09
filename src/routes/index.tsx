@@ -5,13 +5,13 @@ import { Facebook, Instagram, Mail, MapPin, Menu, Phone, X, MessageCircle } from
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bonan Terraplenagem | Terraplenagem em Caxias do Sul – RS" },
+      { title: "Terraplenagem em Caxias do Sul | Bonan Terraplenagem" },
       {
         name: "description",
         content:
-          "Bonan Terraplenagem em Caxias do Sul/RS. Mais de 40 anos de experiência em escavação, aterro, drenagem, nivelamento, compactação, demolições, estradas e açudes. Solicite um orçamento.",
+          "Terraplenagem em Caxias do Sul/RS: escavação, aterro, drenagem, nivelamento, compactação e demolições. Mais de 40 anos de experiência. Peça um orçamento.",
       },
-      { property: "og:title", content: "Bonan Terraplenagem | Terraplenagem em Caxias do Sul – RS" },
+      { property: "og:title", content: "Terraplenagem em Caxias do Sul | Bonan Terraplenagem" },
       { property: "og:description", content: "Mais de 40 anos de experiência em escavação, aterro, drenagem, nivelamento, compactação e demolições em Caxias do Sul/RS." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -76,6 +76,7 @@ const ENDERECO = "Rua Renato Masiero, 67 - Jardim das Hortências, Caxias do Sul
 const businessStructuredData = {
   "@context": "https://schema.org",
   "@type": "GeneralContractor",
+  "@id": "https://bonanterraplenagem.com.br/#empresa",
   name: "Bonan Terraplenagem",
   url: "https://bonanterraplenagem.com.br/",
   image: "https://bonanterraplenagem.com.br/images/bonanterraplenagem-caxiasdosul.jpg",
@@ -100,6 +101,14 @@ const businessStructuredData = {
     "https://www.facebook.com/Bonan-Terraplenagem-425885127505596/",
     "https://www.instagram.com/bonanterraplenagem/",
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Serviços de terraplenagem",
+    itemListElement: servicos.map(([name, description]) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name, description },
+    })),
+  },
   knowsAbout: [
     "Terraplenagem",
     "Escavação",
@@ -155,12 +164,12 @@ function Index() {
       </header>
 
       <section id="inicio" tabIndex={-1} className="relative isolate overflow-hidden bg-navy-deep">
-        <img src="/images/bonanterraplenagem-caxiasdosul.jpg" alt="Máquinas da Bonan Terraplenagem em obra" width={1280} height={720} className="absolute inset-0 -z-10 size-full object-cover opacity-45" />
+        <img src="/images/bonanterraplenagem-caxiasdosul.jpg" alt="Máquinas da Bonan Terraplenagem em obra" fetchPriority="high" width={1280} height={720} className="absolute inset-0 -z-10 size-full object-cover opacity-45" />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy-deep/80 to-transparent" />
         <div className="mx-auto max-w-7xl px-6 py-28 md:py-40">
           <p className="font-display text-lg font-bold uppercase tracking-[0.3em] text-secondary">Caxias do Sul · RS</p>
           <h1 className="mt-4 max-w-3xl font-display text-5xl font-extrabold uppercase leading-[0.95] text-primary-foreground md:text-7xl">Bonan Terraplenagem</h1>
-          <p className="mt-6 max-w-xl text-lg text-primary-foreground/85">Com mais de 40 anos de experiência, iniciou as atividades na construção e, ao longo do tempo, percebeu-se a necessidade dos clientes pelos serviços de terraplenagens.</p>
+          <p className="mt-6 max-w-xl text-lg text-primary-foreground/85">Empresa de terraplenagem em Caxias do Sul/RS, com mais de 40 anos de experiência. Realizamos escavação, aterro, drenagem, nivelamento, compactação de solo e demolições mecanizadas.</p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a href="#contato" className="rounded-md bg-secondary px-7 py-3 font-display text-lg font-bold uppercase tracking-wide text-secondary-foreground transition hover:brightness-110">Solicite um orçamento</a>
             <a href="#servicos" className="rounded-md border-2 border-primary-foreground/40 px-7 py-3 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground transition hover:border-secondary hover:text-secondary">Nossos serviços</a>
@@ -189,7 +198,7 @@ function Index() {
 
       <section id="servicos" className="bg-muted py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionTitle kicker="O que fazemos">Serviços</SectionTitle>
+          <SectionTitle kicker="O que fazemos">Serviços de terraplenagem</SectionTitle>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {servicos.map(([t, d, img]) => (
               <article key={t} className="group overflow-hidden rounded-lg bg-card shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
